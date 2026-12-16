@@ -1,4 +1,4 @@
-# BookSmart-Lead-Desk-AI-enquiry-handling-for-a-business-
+# BookSmart-AI-Projects-:Lead-Desk-And-Call-Desk-for-a-Tutoring-business-
 It's an an AI assistant for Booksmart tutoring , it's a small pretend business
 BookSmart AI Projects: Lead Desk and Call Desk
 
